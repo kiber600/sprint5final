@@ -3,10 +3,10 @@ package main
 import (
 	"fmt"
 
-	"github.com/Yandex-Practicum/tracker/internal/actioninfo"
-	"github.com/Yandex-Practicum/tracker/internal/daysteps"
-	"github.com/Yandex-Practicum/tracker/internal/personaldata"
-	"github.com/Yandex-Practicum/tracker/internal/trainings"
+	actioninfo "github.com/Yandex-Practicum/tracker/internal/actioninfo"
+	daysteps "github.com/Yandex-Practicum/tracker/internal/daysteps"
+	personaldata "github.com/Yandex-Practicum/tracker/internal/personaldata"
+	trainings "github.com/Yandex-Practicum/tracker/internal/trainings"
 )
 
 func main() {
@@ -54,7 +54,7 @@ func main() {
 
 	fmt.Println("Журнал тренировок")
 
-	trains.Print()
+	//trains.Print()
 
 	actioninfo.Info(actions, &trains)
 }
